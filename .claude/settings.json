@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "designer-skills": {
+      "source": {
+        "source": "github",
+        "repo": "Owl-Listener/designer-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "design-research@designer-skills": true,
+    "visual-critique@designer-skills": true
+  }
+}
