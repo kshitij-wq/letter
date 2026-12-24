@@ -13,6 +13,13 @@
       "skillPath": "skills/better-colors/SKILL.md",
       "source": "jakubkrehel/skills",
       "sourceType": "github"
+    },
+    "improve-react": {
+      "commit": "6477745de287cea9bae6aecf6d8847d280ba5ee3",
+      "computedHash": "7a5c6bed331b17132d021e199a0871abafc57ecc32ef005178279b1440279ab5",
+      "skillPath": "skills/improve-react/SKILL.md",
+      "source": "millionco/react-doctor",
+      "sourceType": "github"
     }
   },
   "version": 2
