@@ -1,5 +1,12 @@
 {
   "skills": {
+    "accessibility-engineering": {
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "computedHash": "9e7325a8fa085626e4bd459498293431cba202a064dcf6250942f49ed8ae475e",
+      "skillPath": "skills/accessibility-engineering/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
+    },
     "agency-grid-layout-minimal": {
       "commit": "e822e1e038c94172ed35ecf986c81249795bb7a8",
       "computedHash": "b0432ab3998fd17ad33143f2c490bcf507fc53527e179a8f04e8d891b53f1cbd",
