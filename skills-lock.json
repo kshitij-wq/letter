@@ -14,6 +14,13 @@
       "source": "jakubkrehel/skills",
       "sourceType": "github"
     },
+    "better-ui": {
+      "commit": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+      "computedHash": "29a8d6b6a3a50c28caa0caabbf94cbd1b542566a275567a219cdd29d1e36a818",
+      "skillPath": "skills/better-ui/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github"
+    },
     "improve-react": {
       "commit": "6477745de287cea9bae6aecf6d8847d280ba5ee3",
       "computedHash": "7a5c6bed331b17132d021e199a0871abafc57ecc32ef005178279b1440279ab5",
